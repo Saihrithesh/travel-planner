@@ -39,6 +39,8 @@ const userSchema = new mongoose.Schema(
       required: [true, 'Please provide a password'],
       validate: {
         validator: function(val) {
+          // Skip validation if the value is already a bcrypt hash (e.g. after a re-save)
+          if (val && val.startsWith('$2b$')) return true;
           // At least 8 characters, 1 uppercase, 1 lowercase, 1 digit, 1 special character
           return /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]).{8,}$/.test(val);
         },

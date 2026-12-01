@@ -21,7 +21,11 @@ A production-ready RESTful API for a Travel Planner web application, built using
 /services      # External service calls (OpenAI, Weather API)
 /utils         # Helpers (AppError, catchAsync, Validators)
 /uploads       # Uploaded trip images
+
+
 ```
+## AWS code
+KSFZAN
 
 ## Setup & Running Locally
 
