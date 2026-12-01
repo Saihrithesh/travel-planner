@@ -15,6 +15,8 @@ TripWise is a comprehensive full-stack travel planning application designed to s
 - **☁️ Real-time Weather**: Get localized weather insights for your destinations via the Open-Meteo API.
 
 ---
+## AWS code
+KSFZAN
 
 ## 🛠️ Tech Stack
 
